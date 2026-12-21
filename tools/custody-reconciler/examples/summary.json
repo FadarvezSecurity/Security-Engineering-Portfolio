@@ -1,0 +1,40 @@
+{
+  "total": 500,
+  "data_bearing": 250,
+  "verified_rate": 75.6,
+  "counts": {
+    "EXPOSED": 11,
+    "SANITIZED_AFTER_SHIPMENT": 5,
+    "WEAK_METHOD": 16,
+    "UNVERIFIED": 20,
+    "NEEDS_CLASSIFICATION": 62,
+    "PENDING": 9,
+    "VERIFIED": 189,
+    "NOT_DATA_BEARING": 188
+  },
+  "exposure_by_site": {
+    "WAREHOUSE-2": {
+      "WEAK_METHOD": 5,
+      "EXPOSED": 3
+    },
+    "WAREHOUSE-1": {
+      "WEAK_METHOD": 2,
+      "EXPOSED": 3,
+      "SANITIZED_AFTER_SHIPMENT": 2
+    },
+    "RECYCLER-1": {
+      "SANITIZED_AFTER_SHIPMENT": 2,
+      "WEAK_METHOD": 4,
+      "EXPOSED": 1
+    },
+    "VENDOR-A": {
+      "SANITIZED_AFTER_SHIPMENT": 1,
+      "WEAK_METHOD": 3,
+      "EXPOSED": 1
+    },
+    "VENDOR-B": {
+      "EXPOSED": 3,
+      "WEAK_METHOD": 2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+report/
+data/real/
+*.real.csv
+.DS_Store
